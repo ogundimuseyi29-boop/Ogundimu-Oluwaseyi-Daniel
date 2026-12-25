@@ -4,3 +4,4 @@ Artificial Intelligence
 Python Programming
 IT Automation
 Cloud Technologies
+Graphics Design 
