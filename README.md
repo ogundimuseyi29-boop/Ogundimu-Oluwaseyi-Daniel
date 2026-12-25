@@ -44,14 +44,18 @@ Crawford university(Ogun, Nigeria)
 
 💼 Professional Experience
 Lapo Microfinance Bank
-March2022-Till Date Client support Officer. Conducting client satisfaction.     Developing and delivering training materials and programs to educate client son products.                                                                     maintaining accurate client records, updating customer databases and managing client accounts.                                                                     Reconciling account information and reporting figures discrepancies each month.         Providing technical support and troubleshooting for clients.                 Collaborating with other departments such as sales, marketing, and finance to ensure client needs are met.                                                             Ensuring client satisfaction and fostering long-term relationships between the organization and the clients.                                                  Developing financial model statuses and analyze financial performance of clients.
+March2022-Till Date Client support Officer. 
+
+Conducting client satisfaction.     Developing and delivering training materials and programs to educate client son products.                                                                     maintaining accurate client records, updating customer databases and managing client accounts.                                                                     Reconciling account information and reporting figures discrepancies each month.         Providing technical support and troubleshooting for clients.                 Collaborating with other departments such as sales, marketing, and finance to ensure client needs are met.                                                             Ensuring client satisfaction and fostering long-term relationships between the organization and the clients.                                                  Developing financial model statuses and analyze financial performance of clients.
 
 Crawford university, Ogun,Nigeria
 Admin officer (Intern) Oct.2020-Sept.,2021.                    
+
 Managed office operation by overseeing day-to-day office activities.               Collect and report monthly expense variances and explanations.                    Assisted with the preparation of meetings and events.                          Maintained electronics and paper records and filing systems.                         Type and formatted documents, reports,and correspondence                            Trained new employees on accounting principles and company procedures.
 
 Favour-me media concept 
 I.T/Admin officer Aug2015-Dec.2017
+
 Installed and configured computer software,hardware, and network.
 Troubleshot hardware and software issues,diagnosed and resolved problems quickly and efficiently.
 Ensured the security and protection of anorganization’s information and data.
